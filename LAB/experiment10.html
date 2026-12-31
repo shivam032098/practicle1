@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase - Responsive Navbar</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #222;
+      color: #fff;
+      padding: 0.9rem 2rem;
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+    .nav-links a,
+    .nav-actions a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .nav-actions {
+      display: flex;
+      gap: 1.2rem;
+    }
+    .hero {
+      padding: 2.5rem 2rem;
+    }
+    .hero h1 {
+      margin-bottom: 0.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 0.8rem;
+      }
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">ShopEase</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Deals</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#">Cart</a>
+      <a href="#">Login</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Welcome to ShopEase!</h1>
+    <p>Your one-stop destination for all shopping needs.</p>
+  </section>
+  <hr style="border: 1px solid black; margin:15px 0;">
+  <footer style="margin-left: 30px;">
+  <h3>Student Details</h3>
+  <p>
+    <b>Name: </b> Shivam Jaiswal<br>
+    <b>Class and Section:</b> CSE-DS-3 <br>
+    <b>Admission Number:</b> 2026B15410179 <br>
+  </p>
+  </footer>
+</body>
+</html>
