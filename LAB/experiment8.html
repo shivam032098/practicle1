@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile Cards - Flexbox</title>
+  <style>
+    body {
+      font-family: "Times New Roman", serif;
+      background-color: #fff;
+      margin: 0;
+      padding: 30px;
+    }
+    .container {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      border: 2px solid #000;
+      padding: 30px;
+    }
+    .card {
+      width: 220px;
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    }
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background-color: #007bff;
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto 14px;
+    }
+    .card h3 {
+      margin: 8px 0 4px;
+      font-size: 18px;
+    }
+    .card p {
+      margin: 2px 0;
+      color: #555;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="avatar">JK</div>
+      <h3>Jeet Kumar</h3>
+      <p>B.Tech - CSE</p>
+      <p>Roll No: 21CS1007</p>
+      <p>1st Year</p>
+    </div>
+
+    <div class="card">
+      <div class="avatar">AR</div>
+      <h3>Asha Rani</h3>
+      <p>B.Tech - IT</p>
+      <p>Roll No: 21IT1012</p>
+      <p>1st Year</p>
+    </div>
+
+    <div class="card">
+      <div class="avatar">RK</div>
+      <h3>Rohit Kumar</h3>
+      <p>B.Tech - ECE</p>
+      <p>Roll No: 21EC1009</p>
+      <p>1st Year</p>
+    </div>
+  </div>
+  <hr style="border: 1px solid black; margin:15px 0;">
+  <footer style="margin-left: 30px;">
+  <h3>Student Details</h3>
+  <p>
+    <b>Name: </b> Shivam Jaiswal<br>
+    <b>Class and Section:</b> CSE-DS-3 <br>
+    <b>Admission Number:</b> 2026B15410179 <br>
+  </p>
+  </footer>
+</body>
+</html>
